@@ -1,0 +1,9 @@
+__pycache__/
+.venv/
+.cache/
+*.pt
+*.pth
+outputs/
+.env
+Ultralytics/
+submission_deep_learning.zip

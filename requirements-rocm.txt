@@ -1,0 +1,14 @@
+# WSL2 Ubuntu 24.04, Python 3.12, AMD ROCm 7.2.1 only.
+# Windows driver, ROCm runtime and ROCDXG are separate prerequisite steps.
+# Do not install the CPU/CUDA requirements.txt into this environment afterwards.
+# Source: AMD Install PyTorch for ROCm, docs-7.2.1 (Ubuntu 24.04 tab).
+-c constraints-rocm.txt
+torch @ https://repo.radeon.com/rocm/manylinux/rocm-rel-7.2.1/torch-2.9.1%2Brocm7.2.1.lw.gitff65f5bc-cp312-cp312-linux_x86_64.whl
+torchvision @ https://repo.radeon.com/rocm/manylinux/rocm-rel-7.2.1/torchvision-0.24.0%2Brocm7.2.1.gitb919bd0c-cp312-cp312-linux_x86_64.whl
+triton @ https://repo.radeon.com/rocm/manylinux/rocm-rel-7.2.1/triton-3.5.1%2Brocm7.2.1.gita272dfa8-cp312-cp312-linux_x86_64.whl
+ultralytics==8.3.221
+numpy==1.26.4
+opencv-python==4.11.0.86
+Pillow>=10,<13
+matplotlib>=3.8,<4
+PyYAML>=6,<7

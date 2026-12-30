@@ -1,0 +1,6 @@
+# AMD's published Ubuntu 24.04 / Python 3.12 / ROCm 7.2.1 wheel set.
+torch==2.9.1+rocm7.2.1.lw.gitff65f5bc
+torchvision==0.24.0+rocm7.2.1.gitb919bd0c
+triton==3.5.1+rocm7.2.1.gita272dfa8
+numpy==1.26.4
+opencv-python==4.11.0.86

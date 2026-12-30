@@ -1,0 +1,8 @@
+# Use Python 3.11 or 3.12. Install the matching torch/torchvision pair first.
+torch==2.8.0
+torchvision==0.23.0
+ultralytics==8.3.221
+numpy>=1.26,<3
+Pillow>=10,<13
+matplotlib>=3.8,<4
+PyYAML>=6,<7
